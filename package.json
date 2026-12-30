@@ -1,7 +1,10 @@
 {
   "name": "kas-rt",
   "version": "0.1.0",
-  "scripts": { "start": "node backend/server.js", "seed": "node database/seed.js" },
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node database/seed.js"
+  },
   "dependencies": {
     "bcrypt": "^5.1.1",
     "cookie-parser": "^1.4.7",
